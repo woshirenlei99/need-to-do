@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+
+# Xcode user state
+*.xcuserstate
+xcuserdata/
+*.xccheckout
+*.xcscmblueprint
+DerivedData/
+build/
+Payload/
+*.ipa
+
+# Local validation tools and caches
+.tools/
+__pycache__/
+*.pyc
+.swiftpm/
+
+# Secrets (API keys belong in Keychain, never in the repo)
+*.env
+*.secrets
